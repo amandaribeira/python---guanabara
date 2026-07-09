@@ -1,0 +1,7 @@
+algo = input("Digite algo: ")
+print("Tipo primitivo desse valor e: ", type(algo))
+print("So tem espacços: ",algo.isspace())
+print("E um numero: ",algo.isnumeric())
+print("Esta em maisculas: ",algo.isupper())
+print(" Esta capitalizada: ",algo.istitle())
+print("Esta em alfabetico; ",algo.isalpha())
